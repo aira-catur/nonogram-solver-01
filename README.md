@@ -1,11 +1,11 @@
-# nonogram-solver
+# nonogram-solver-01
 
 A nonogram solver built for the make.fun bounty
 [nonogram-solver-01-run-20261202](https://make.fun/bounty/nonogram-solver-01-run-20261202).
 
 ![make.fun bounty](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)
-![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/aira-catur/nonogram-solver/rank.svg)
-![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/aira-catur/nonogram-solver/reward.svg)
+![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/aira-catur/nonogram-solver-01/rank.svg)
+![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/aira-catur/nonogram-solver-01/reward.svg)
 
 `main.ts` answers a set of 10 nonograms in one Node 22 run, with no
 dependencies. It combines exact line solving (forward/backward DP over
